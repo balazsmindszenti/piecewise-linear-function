@@ -1,5 +1,6 @@
-# piecewise-linear-function
-This github repository contains a class that represents a piecewise linear function defined by a set of points.
+# Piecewise Linear Function
+This github repository contains a class that represents a real-valued piecewise linear function defined by a set of points.
+
 The following operations are supported:
 * evaluating the function at a given real number,
 * adding or subtracting two piecewise linear functions,
